@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.container {
+    padding: 40px 80px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+.header {
+    padding: 20px 50px;
+    background-image: radial-gradient(circle at left bottom, hotpink, aquamarine);
+    font-size: 27px;
+}
+.menu {
+    position: relative;
+}
+.ctg {
+    font-size: 24px;
+    padding: 14px 50px;
+    background-image: linear-gradient(45deg, blue, green);
+    color: white;
+    border: 0;
+    cursor: pointer;
+}
+.list {
+    display: none;
+    position: absolute;
+    width: 100%;
+    list-style: none;
+    padding-left: 0;
+}
+.link {
+    text-decoration: none;
+    display: block;
+    background-color: gold;
+    padding: 12px 20px;
+    border: 2px solid red;
+    color: black;
+    font-size: 19px;
+}
+.menu:hover > .list {
+    display: block;
+    animation: show 0.3s linear;
+}
+@keyframes show {
+    0% {
+        translate: -30%;
+        opacity: 0;
+    }
+    100% {
+        translate: 0;
+        opacity: 1;
+    }
+}
+.list2 .link {
+    background-color: lime;
+    border-color: green;
+}
+.haslist {
+    position: relative;
+}
+.haslist > .link {
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+}
+.haslist .list {
+    top: 0;
+    left: 100%;
+}
+.haslist:hover > .list {
+    display: block;
+    animation: show2 0.3s linear;
+}
+@keyframes show2 {
+    0% {
+        rotate: y -90deg;
+        opacity: 0;
+    }
+    100% {
+        rotate: y 0deg;
+        opacity: 1;
+    }
+}
+.list3 .link {
+    background-color: skyblue;
+    border-color: blue;
+}
